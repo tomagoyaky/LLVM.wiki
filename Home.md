@@ -1,5 +1,6 @@
 # Welcome to the LLVM wiki!
-`href:[Getting Started with the LLVM System](http://llvm.org/docs/GettingStarted.html#requirements)`
+* [Getting Started with the LLVM System](http://llvm.org/docs/GettingStarted.html#requirements)  
+
 ## Software Requirements  
 Package	Version	Notes  
 * GNU Make	3.79, 3.79.1	Makefile/build processor
